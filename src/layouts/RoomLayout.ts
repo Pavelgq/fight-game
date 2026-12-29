@@ -17,6 +17,7 @@ const TITLE_Y = 70;
 const SUBTITLE_Y = 120;
 const BUTTONS_START_Y = 220;
 const BUTTONS_GAP = 16;
+const BUTTON_WIDTH = 232;
 
 export function getRoomLayout() {
   return {
@@ -35,7 +36,7 @@ export function getRoomLayout() {
       x: cx,
       startY: y(BUTTONS_START_Y),
       gap: y(BUTTONS_GAP),
-      designWidth: menuButton.designWidth,
+      designWidth: BUTTON_WIDTH,
       fontSize: menuButton.fontSize,
     },
   };

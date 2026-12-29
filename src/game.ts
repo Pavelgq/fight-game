@@ -9,6 +9,7 @@ import { RoomScene } from "./scenes/RoomScene/RoomScene";
 import { BattleSelectScene } from "./scenes/BattleSelectScene/BattleSelectScene";
 import { BattleScene } from "./scenes/BattleScene/BattleScene";
 import { CharacterInfoScene } from "./scenes/CharacterInfoScene/CharacterInfoScene";
+import { DeckScene } from "./scenes/DeckScene/DeckScene";
 import { StubScene } from "./scenes/StubScene/StubScene";
 
 const dpr = getDisplayPixelRatio();
@@ -38,11 +39,11 @@ const config: Types.Core.GameConfig = {
     BattleSelectScene,
     BattleScene,
     CharacterInfoScene,
+    DeckScene,
 
     new StubScene("TrainerScene", "Тренер"),
     new StubScene("TrainerSelectScene", "Выбор тренера"),
     new StubScene("TrainingScene", "Тренировка"),
-    new StubScene("DeckScene", "Колода приёмов"),
   ],
 };
 
